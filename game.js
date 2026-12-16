@@ -154,7 +154,7 @@
     if(state.drag && state.lastMouse){
       const dx=state.mouseX-state.lastMouse.x,dy=state.mouseY-state.lastMouse.y;
       const shoulderX=state.x+.25,shoulderY=state.y+.35;
-      const hx=shoulderX+Math.sin(state.angle)*2.45,hy=shoulderY-Math.cos(state.angle)*2.45;
+      const hx=shoulderX-Math.sin(state.angle)*2.45,hy=shoulderY+Math.cos(state.angle)*2.45;
       let contact=null;
       for(const p of platforms){const h=pointRect(hx,hy,p);if(h.dist<.42){contact={p,h};break;}}
       if(contact){
