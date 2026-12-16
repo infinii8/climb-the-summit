@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Climb the Summit — A Hammer Physics Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+</head>
+<body>
+  <div id="game"></div>
+  <div class="topbar">
+    <div class="brand"><span class="brand-mark">▲</span><div><strong>CLIMB THE SUMMIT</strong><small>A tiny test of patience</small></div></div>
+    <div class="stats"><div><small>ALTITUDE</small><strong id="altitude">0 m</strong></div><div><small>BEST</small><strong id="best">0 m</strong></div></div>
+  </div>
+  <div class="hint" id="hint"><b>HOW TO PLAY</b><span>Move your mouse to aim the hammer. Hold <kbd>LEFT CLICK</kbd> and drag against the rocks to push yourself upward.</span></div>
+  <div class="bottom">
+    <div class="tip" id="tip">Find a grip. Push. Don't panic.</div>
+    <div class="actions"><button id="restart">↻ Restart</button><button id="sound" aria-label="Toggle sound">♪ Sound: Off</button></div>
+  </div>
+  <div class="message" id="message"><div class="panel"><div class="eyebrow">THE SUMMIT IS WAITING</div><h1>One careful push<br>at a time.</h1><p>Use your hammer to climb. Every fall is a lesson.</p><button id="start">Start climbing <span>→</span></button></div></div>
+  <div class="win hidden" id="win"><div class="panel"><div class="eyebrow">YOU MADE IT</div><h1>Against all odds.</h1><p>You reached the summit. That's no small thing.</p><button id="again">Climb again ↻</button></div></div>
+  <script src="game.js"></script>
+</body>
+</html>
